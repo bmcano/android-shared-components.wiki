@@ -22,3 +22,8 @@ The canvas size should be the same as the gradient size in `px`.
 ### Exporting
 In InkScape you can export as a `png`.
 
+# Tablet Screenshots
+
+These are not as important to portray in the same way as the phone screenshots. For these just take the unframed screenshots for a 10-inch tablet.
+For the screenshots mimic most of the phone screenshots. Avoid any that do not make sense without the helping text.
+

@@ -4,6 +4,8 @@ Using my template file `phone_screenshot_template.svg` and InkScape. Follow thes
 
 ### Gradient Background
 Use https://mdigi.tools/gradient-generator/ to create the gradient with the primary color being from the app theme. Then a secondary color that is well suited. Use the following dimensions.
+- Gradient Type: Linear Gradient
+- Direction: Top to Bottom
 - Width: 1824px
 - Height: 3500px
 

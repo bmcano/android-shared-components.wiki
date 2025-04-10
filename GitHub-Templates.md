@@ -2,7 +2,7 @@
 
 For issues we have two types of templates depending on the change. If none of these apply, can create an issue from scratch.
 
-To enable templates you must go into the repository settings and enable it.
+To use templates you must go into the repository settings and enable it.
 
 `.github/ISSUE_TEMPLATE/defect.md`
 ```md

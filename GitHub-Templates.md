@@ -66,7 +66,7 @@ assignees: bmcano
 
 Since issues with track any stories we complete we can link them all here and any other small changes we make.
 
-`/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md`
+`.github/PULL_REQUEST_TEMPLATE/pull_request_template.md`
 ```md
 ## Description
 <!-- Provide a clear and concise summary of the changes in this PR. Include summary of the changes made. -->
